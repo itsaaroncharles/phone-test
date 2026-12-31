@@ -8,9 +8,9 @@ input:focus-visible,button:focus-visible{outline:3px solid #2347D9;outline-offse
 (function () {
   var $ = function (i) { return document.getElementById(i) }, m = $('m'), S = 'phone-test-key', N = 'AES-GCM', busy = false
   var un = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0) }) }
-  var say = function (t) { m.textContent = t }, pct = function () { if (busy) say('Loading ' + Math.min(99, Math.round(got / 9258766 * 100)) + '%') }, got = 0, file
+  var say = function (t) { m.textContent = t }, pct = function () { if (busy) say('Loading ' + Math.min(99, Math.round(got / 9264451 * 100)) + '%') }, got = 0, file
   // Starts at once, so it's mostly here by the time the passcode is typed.
-  function load() { got = 0; file = (async function () { var r = await fetch('app.bin?v=4512cf672c'); if (!r.ok) throw 0; var rd = r.body.getReader(), p = [], x; while (!(x = await rd.read()).done) { p.push(x.value); got += x.value.length; pct() } return new Blob(p).arrayBuffer() })(); file.catch(function () {}) }
+  function load() { got = 0; file = (async function () { var r = await fetch('app.bin?v=7a7252168a'); if (!r.ok) throw 0; var rd = r.body.getReader(), p = [], x; while (!(x = await rd.read()).done) { p.push(x.value); got += x.value.length; pct() } return new Blob(p).arrayBuffer() })(); file.catch(function () {}) }
   async function open(raw) {
     busy = true; $('b').disabled = true; pct()
     try {
